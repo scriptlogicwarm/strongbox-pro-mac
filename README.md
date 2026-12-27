@@ -62,3 +62,4 @@ Set a long vault passphrase on day one and turn on the auto lock timeout, then a
 Strongbox Pro Mac is a product name and trademark of its respective vendor. Windows 10 and Windows 11 are trademarks of Microsoft. This page is an independent write-up and is not affiliated with or endorsed by the vendor.
 
 <!-- m:a501b4a87c -->
+
